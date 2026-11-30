@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T16:00:53Z",
+  "generatedAt": "2026-11-30T19:58:23Z",
   "albums": [
     {
       "title": "american dream",
@@ -557,7 +557,7 @@
         "height": 0.9667612687813021
       },
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -581,7 +581,7 @@
         "height": 0.5897907605587093
       },
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-25598377-1672278811-2749.jpeg"
@@ -608,7 +608,7 @@
       },
       "labelCrop": null,
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -1215,7 +1215,7 @@
       },
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -1234,7 +1234,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -1351,7 +1351,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -1375,7 +1375,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-968765-1557204468-3045.jpeg"
@@ -1402,7 +1402,7 @@
         "height": 0.9667666666666666
       },
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-5041370-1383887252-1301.jpeg"
@@ -1424,7 +1424,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -2110,7 +2110,7 @@
         "height": 0.97
       },
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": true
     },
     {
@@ -2129,7 +2129,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -2172,7 +2172,7 @@
         "height": 0.97
       },
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-23949476-1661717939-1990.jpeg"
@@ -2194,7 +2194,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -2213,7 +2213,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-11602886-1519547045-9463.jpeg"
@@ -2355,7 +2355,7 @@
         "height": 0.8911031294358399
       },
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -2403,7 +2403,7 @@
       },
       "labelCrop": null,
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -2917,7 +2917,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -2936,7 +2936,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -4144,7 +4144,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -4168,7 +4168,7 @@
       },
       "labelCrop": null,
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -5234,7 +5234,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -5253,7 +5253,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-1028344-1759113702-1361.jpeg"
@@ -6278,7 +6278,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -6297,7 +6297,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -6316,7 +6316,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "pop",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -7439,7 +7439,7 @@
         "height": 0.9683833333333333
       },
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-10440215-1602257287-7239.jpeg"
@@ -7461,7 +7461,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -7485,7 +7485,7 @@
       },
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-17241163-1613210399-4987.jpeg",
@@ -8060,7 +8060,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -8079,7 +8079,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-11490858-1791022106-5555.jpeg"
@@ -8101,7 +8101,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -11896,7 +11896,7 @@
       },
       "labelCrop": null,
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-20571154-1734183744-6948.jpeg"
@@ -11928,7 +11928,7 @@
         "height": 1.0
       },
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -11952,7 +11952,7 @@
       },
       "labelCrop": null,
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -11971,7 +11971,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -12009,7 +12009,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -13557,7 +13557,7 @@
         "height": 0.97
       },
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -13576,7 +13576,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -13595,7 +13595,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -13624,7 +13624,7 @@
       },
       "labelCrop": null,
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-1892372-1250571632.jpeg"
@@ -13679,7 +13679,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-162682-1727953279-4588.jpeg",
@@ -14361,7 +14361,7 @@
       },
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -14385,7 +14385,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -15416,7 +15416,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -15435,7 +15435,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -17636,7 +17636,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -17655,7 +17655,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": true,
       "hiddenImageHashes": [
         "R-34385638-1763207485-9776.jpeg",
@@ -17935,7 +17935,7 @@
       },
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-28867897-1699713617-1425.jpeg"
@@ -17957,7 +17957,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "hip_hop_rnb",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -20413,7 +20413,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -20432,7 +20432,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "pop",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-14827807-1703885909-6135.jpeg"
@@ -21083,7 +21083,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false,
       "hiddenImageHashes": [
         "R-6549215-1639839916-7490.jpeg"
@@ -21124,7 +21124,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -21143,7 +21143,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -22716,7 +22716,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -22735,7 +22735,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -24742,7 +24742,7 @@
       },
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -25777,7 +25777,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": true
     },
     {
@@ -25796,7 +25796,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -25815,7 +25815,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "modern_rock",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -25967,7 +25967,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -25986,7 +25986,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "pool",
+      "status": "in_crate",
       "newRelease": false
     },
     {
@@ -26650,7 +26650,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -26669,7 +26669,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -26688,7 +26688,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     },
     {
@@ -26707,7 +26707,7 @@
       "discCrop": null,
       "labelCrop": null,
       "crate": "classics",
-      "status": "in_crate",
+      "status": "pool",
       "newRelease": false
     }
   ]
