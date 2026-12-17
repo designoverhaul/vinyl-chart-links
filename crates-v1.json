@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T17:48:02Z",
+  "generatedAt": "2026-12-17T13:59:26Z",
   "crateOrder": [
     "classics",
     "modern_rock",
@@ -1122,6 +1122,50 @@
         {
           "kind": "record",
           "album": {
+            "title": "Graceland",
+            "artistName": "Paul Simon",
+            "year": 1986,
+            "genre": "Singer/Songwriter",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "529574560",
+            "musicBrainzID": null,
+            "discogsReleaseID": 13216370,
+            "discogsMasterID": 55658,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/jYMt9ps-KJVUJftdFKXmWzvnoyMp_UOmzzHP7CkCI7I/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjE2/MzcwLTE1NTAxNjQ5/MDYtNjM3Ny5qcGVn.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/lq-W4hcKj8bU0TdZcwwYSfWPGv0CASVCl_hkAnN0dws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjE2/MzcwLTE1NTAxNjQ5/MDUtOTc3OS5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Paul Simon",
+          "dividerAlignment": "center",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
             "title": "Wish You Were Here",
             "artistName": "Pink Floyd",
             "year": 1975,
@@ -1236,174 +1280,16 @@
         {
           "kind": "divider",
           "dividerName": "Pink Floyd",
-          "dividerAlignment": "center",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Sounds of Silence",
-            "artistName": "Simon & Garfunkel",
-            "year": 1966,
-            "genre": "Folk-Rock",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "192480256",
-            "musicBrainzID": null,
-            "discogsReleaseID": 4188633,
-            "discogsMasterID": 27811,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/Wol1h-jcbenT3WYHPPBZuqmNW46H-_swdBeBF-YGQNg/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODg2/MzMtMTM1ODAyMjU1/MC0yNzM2LmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/Bakz3dPGazKFRHJAgCOIT4aja_5xSR0JDiIxsY7-9os/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODg2/MzMtMTQ5NjUxNjY1/Mi0zOTU4LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Bookends",
-            "artistName": "Simon & Garfunkel",
-            "year": 1968,
-            "genre": "Singer/Songwriter",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "203303421",
-            "musicBrainzID": null,
-            "discogsReleaseID": 31751795,
-            "discogsMasterID": 27757,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/WKBd9m75-M0O9Tg7jIMiep6f9TtWn4v7mf_tKafkp4M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzUx/Nzk1LTE3MjY1MTI1/ODYtMTUxNS5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/Jphp6vkFkJLqS-kxANH4ScDrp_3Tw84XAYSMys0Orho/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzUx/Nzk1LTE3NDI2ODMx/NDMtODkwNi5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Bridge Over Troubled Water",
-            "artistName": "Simon & Garfunkel",
-            "year": 1970,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "324127933",
-            "musicBrainzID": null,
-            "discogsReleaseID": 2002805,
-            "discogsMasterID": 27765,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/3QCoXPan8tsXJmuAM5B60C0utWtklzUGIAEnTsDXd5E/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDI4/MDUtMTMzOTAyNTgx/OS0yNTMzLmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/9T4YQB0RmKn4Z752jtXL8k3lr5QcyZr-rFZePBn4kA0/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDI4/MDUtMTMxNjYwMDc1/Mi5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Simon & Garfunkel",
           "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
           "kind": "record",
           "album": {
-            "title": "Fly Like an Eagle",
-            "artistName": "Steve Miller Band",
-            "year": 1976,
-            "genre": "Rock",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440832463",
-            "musicBrainzID": null,
-            "discogsReleaseID": 7197220,
-            "discogsMasterID": 82406,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/UdbwjtZanRDQvVa5cd22rTgKwKCZhpbXK8xxfllO9FI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTcy/MjAtMTY3MTY2MDA0/My02NTIyLmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/rjHdXtxNJzNtIF-ePXYOQywJg36JzFBLoMcBN1xWJyE/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTcy/MjAtMTY3MTY2MDA0/My00NDI2LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Book of Dreams",
-            "artistName": "Steve Miller Band",
+            "title": "Marquee Moon",
+            "artistName": "Television",
             "year": 1977,
-            "genre": "Rock",
+            "genre": "Alternative",
             "spineColor": [
               0.2,
               0.2,
@@ -1411,9 +1297,9 @@
               1.0
             ],
             "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
+              1.0,
+              1.0,
+              1.0,
               1.0
             ],
             "coverColor": [
@@ -1422,14 +1308,57 @@
               0.2,
               1.0
             ],
-            "appleMusicID": "1440843310",
+            "appleMusicID": "1049069472",
             "musicBrainzID": null,
-            "discogsReleaseID": 899603,
-            "discogsMasterID": 82408,
+            "discogsReleaseID": 29459986,
+            "discogsMasterID": 6202,
             "frontURL": null,
-            "backURL": "https://i.discogs.com/fuOaBo4EBWxQK69Rz-xvMMaxTAyvnh3c7WYmEtYab-4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTYw/My0xMzIzMDQyMTk1/LnBuZw.jpeg",
+            "backURL": "https://i.discogs.com/q_8qnXDRYFJWRP--bPeobnrGx0zP_GX3Mx8Mq8VCH1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDU5/OTg2LTE3MDUyODk3/NjktODI0MC5qcGVn.jpeg",
             "discURL": null,
-            "labelURL": "https://i.discogs.com/vQMPzrpEDwhzaJtfnQOHg0YMolnZQYLcmClURRXyxiI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTYw/My0xMjY3MzMwNjM2/LmpwZWc.jpeg",
+            "labelURL": "https://i.discogs.com/crOE5SmVJyWKcSZnozaB4ivZuaDRCZ8GLWMUP7KbQUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDU5/OTg2LTE3MDUyODk3/NzktMTc3NC5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": {
+              "x": 0.015,
+              "y": 0.015,
+              "width": 0.97,
+              "height": 0.97
+            }
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Adventure",
+            "artistName": "Television",
+            "year": 1978,
+            "genre": "Alternative",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "298683580",
+            "musicBrainzID": null,
+            "discogsReleaseID": 1373375,
+            "discogsMasterID": 6206,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/nnJ4hBDwoh6iVhVsOws9pR4Hmtw8n4gNiJVqHxeltRM/rs:fit/g:sm/q:90/h:400/w:405/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzMz/NzUtMTI5ODM0MTM1/OS5qcGVn.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/yfLZY7XAiK53tXjLSj80DENsvAwKah0QFw6atVn--Fk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzMz/NzUtMTY1MDU5NDYy/My02ODI3LmpwZWc.jpeg",
             "backCrop": null,
             "discCrop": null,
             "labelCrop": null
@@ -1437,90 +1366,8 @@
         },
         {
           "kind": "divider",
-          "dividerName": "Steve Miller Band",
+          "dividerName": "Television",
           "dividerAlignment": "leading",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Arc of a Diver",
-            "artistName": "Steve Winwood",
-            "year": 1980,
-            "genre": "Rock",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1480068101",
-            "musicBrainzID": null,
-            "discogsReleaseID": 1241216,
-            "discogsMasterID": 76668,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/qSaV7Hf7q4-KeaIZ1i7GbZQMnJXjjBLwQ2E98UIMYbI/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDEy/MTYtMTIxNzExNTky/Ni5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/bC8BgDimlOWA_DFkXMZMC5cPxQhkpNXYpwxIf1Vzffs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDEy/MTYtMTM4NDQ4Nzk4/NC0yMjM1LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Back In the High Life",
-            "artistName": "Steve Winwood",
-            "year": 1986,
-            "genre": "Rock",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1449494385",
-            "musicBrainzID": null,
-            "discogsReleaseID": 7344497,
-            "discogsMasterID": 76670,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/Xv4WVyp-BMuMkDFyniMYWql-ZGNZyikJ1nZSHGtum5A/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNDQ0/OTctMTQzOTQyMDE3/NC00NTc2LmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/dAvvKljOfKzawpRdd4CUqFY8wKXgNW8NITjGNPXOzwg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNDQ0/OTctMTY0MDkyNDQx/Ny02MzM3LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Steve Winwood",
-          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -1645,7 +1492,7 @@
         {
           "kind": "divider",
           "dividerName": "The Allman Brothers Band",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -1814,7 +1661,7 @@
         {
           "kind": "divider",
           "dividerName": "The Beach Boys",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -2018,7 +1865,7 @@
         {
           "kind": "divider",
           "dividerName": "The Beatles",
-          "dividerAlignment": "center",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -2224,6 +2071,164 @@
         {
           "kind": "divider",
           "dividerName": "The Clash",
+          "dividerAlignment": "center",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Strange Days",
+            "artistName": "The Doors",
+            "year": 1967,
+            "genre": "Rock",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1622362830",
+            "musicBrainzID": null,
+            "discogsReleaseID": 605313,
+            "discogsMasterID": 45326,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/PGUMwCUq4-RlLNY_tVFfh0bCrsWCH9Ro4TUI2463F90/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTMx/My0xMzQ4Nzk0NjU3/LTMzOTMuanBlZw.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/oCLIMPbkaRbjeNci6CMPT7oyBm2LgXUTWElSkFpop6k/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTMx/My0xMjgxNDE4NjQ5/LmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "The Doors",
+            "artistName": "The Doors",
+            "year": 1967,
+            "genre": "Psychedelic Rock",
+            "spineColor": [
+              0.5,
+              0.35,
+              0.15,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ],
+            "coverColor": [
+              0.45,
+              0.3,
+              0.1,
+              1.0
+            ],
+            "appleMusicID": "1622368510",
+            "musicBrainzID": "499f1b22-9901-4873-8aef-ab7987162e46",
+            "discogsReleaseID": 11821662,
+            "discogsMasterID": 45347,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/gOE0tsRDLNIdYuLLoCCuzBCc3ZWyo9HVfIXtFwaxtbQ/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODIx/NjYyLTE2MjM3NTkz/NzEtMTU2My5qcGVn.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/iiCrTH34ZcDtfBZizo-vw8ZdUiwVCvvQAZq0PN989vs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODIx/NjYyLTE2MjM3NTkz/NzAtMTE5MC5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Morrison Hotel",
+            "artistName": "The Doors",
+            "year": 1970,
+            "genre": "Blues Rock",
+            "spineColor": [
+              0.3,
+              0.4,
+              0.3,
+              1.0
+            ],
+            "spineAccentColor": [
+              0.0,
+              1.0,
+              0.0,
+              1.0
+            ],
+            "coverColor": [
+              0.25,
+              0.35,
+              0.25,
+              1.0
+            ],
+            "appleMusicID": "1622467535",
+            "musicBrainzID": "280d7ddb-5564-4fcc-b218-3b972bed7c82",
+            "discogsReleaseID": 4289876,
+            "discogsMasterID": 45415,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/eIdx3CJfdJDC5masVpExQ3IdUpuSdU_n1vHPEQ8MbYs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODk4/NzYtMTM2MDg0MzE2/MC01NDEwLmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/3SJkVRiCyj2YznKEmOkk885d384P3qzFeTsDctK_iHc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODk4/NzYtMTM5NjYyNDI3/NS00ODEyLmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "L.A. Woman",
+            "artistName": "The Doors",
+            "year": 1971,
+            "genre": "Blues Rock",
+            "spineColor": [
+              0.6,
+              0.5,
+              0.3,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ],
+            "coverColor": [
+              0.55,
+              0.45,
+              0.25,
+              1.0
+            ],
+            "appleMusicID": "1622471682",
+            "musicBrainzID": "b163168d-6789-3be6-818b-f93c6e004ced",
+            "discogsReleaseID": 4622918,
+            "discogsMasterID": 45432,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/U29UBANgNTN873HPLV7N67fHnSKNcyAIXMN36rhPnoQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MjI5/MTgtMTQ2NDkwNDEx/Ni04NTM2LmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/3BHTWb7qKTVNBGNpag3ZHgUHUj0tjlJsqAWelOuVolY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MjI5/MTgtMTQ2NDkwNDEy/NS05MzE5LmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "The Doors",
           "dividerAlignment": "trailing",
           "dividerCompact": false
         },
@@ -2777,6 +2782,173 @@
         {
           "kind": "record",
           "album": {
+            "title": "Black Celebration",
+            "artistName": "Depeche Mode",
+            "year": 1986,
+            "genre": "",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "665403454",
+            "musicBrainzID": null,
+            "discogsReleaseID": 1442377,
+            "discogsMasterID": 17749,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/xuJkUxBX9F7j_-3dXkxDZjKk79ZH3gYJ55hTjm0op3Y/rs:fit/g:sm/q:90/h:600/w:564/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIz/NzctMTM2NTgxNjIx/NC04ODczLmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/FuJsZzhOG-5aT2dKFpj-QiplcAVWiU6NsUrGnfi6iCI/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIz/NzctMTM2NTgxNjIy/Mi05NjMyLmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Music for the Masses",
+            "artistName": "Depeche Mode",
+            "year": 1987,
+            "genre": "Synth-Pop",
+            "spineColor": [
+              0.4,
+              0.3,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.35,
+              0.25,
+              0.18,
+              1.0
+            ],
+            "appleMusicID": "1174246735",
+            "musicBrainzID": null,
+            "discogsReleaseID": 85252,
+            "discogsMasterID": 17967,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/8-41bGF3ZHnjSgfus3AItc9aDaYf0gy4B6zZqK7imvo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MjUy/LTEzNjAzNzgyMzgt/OTM5MS5qcGVn.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/VTfal29O-AFMdNoKLqmxN44G-rxkI-txJeIBy_NtdGs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MjUy/LTEzNjAzNzgyOTIt/MjY2OC5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null,
+            "hiddenImageHashes": [
+              "R-85252-1649180716-3396.jpeg"
+            ]
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Violator",
+            "artistName": "Depeche Mode",
+            "year": 1990,
+            "genre": "Synth-Pop",
+            "spineColor": [
+              0.05,
+              0.05,
+              0.05,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "coverColor": [
+              0.02,
+              0.02,
+              0.02,
+              1.0
+            ],
+            "appleMusicID": "665404621",
+            "musicBrainzID": "71f1482e-e63f-3b2c-811b-939f62708f2a",
+            "discogsReleaseID": 6824309,
+            "discogsMasterID": 18080,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/haYKL9EPRWxNU3zBbFQNTLpDt-WHscYWB29W2kDsbp4/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MjQz/MDktMTQyNzQ2ODU4/Ny0zODc0LmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/ulhl48uk-0oeCpKziKPq_codZMrVQFsS9jxFGT0gDSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MjQz/MDktMTQyNzQ2ODU4/Ny04MDIzLmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null,
+            "hiddenImageHashes": [
+              "R-6824309-1427468587-7648.jpeg"
+            ]
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Songs of Faith and Devotion",
+            "artistName": "Depeche Mode",
+            "year": 1993,
+            "genre": "Alternative Rock",
+            "spineColor": [
+              0.3,
+              0.2,
+              0.15,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "coverColor": [
+              0.25,
+              0.18,
+              0.12,
+              1.0
+            ],
+            "appleMusicID": "665414502",
+            "musicBrainzID": null,
+            "discogsReleaseID": 90395,
+            "discogsMasterID": 22360,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/S5I8fsu5ZTQLZ3cP43p0SkozaBteXYu4oUVuwzPWASc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMzk1/LTEzMDIzNDg1NDMu/anBlZw.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/k2kAwjPr57IrdileqWx6Z_b5ZTFqI2Hqtprtww7CoHQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMzk1/LTE1ODc2ODI4MDIt/MzUwNi5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null,
+            "hiddenImageHashes": [
+              "R-90395-1501428915-3941.jpeg"
+            ]
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Depeche Mode",
+          "dividerAlignment": "leading",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
             "title": "Either/Or",
             "artistName": "Elliott Smith",
             "year": 1997,
@@ -2902,7 +3074,7 @@
         {
           "kind": "divider",
           "dividerName": "Elliott Smith",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -3039,7 +3211,7 @@
         {
           "kind": "divider",
           "dividerName": "Fleet Foxes",
-          "dividerAlignment": "center",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -3159,7 +3331,7 @@
         {
           "kind": "divider",
           "dividerName": "Foo Fighters",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -3284,7 +3456,7 @@
         {
           "kind": "divider",
           "dividerName": "Green Day",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -3418,7 +3590,7 @@
         {
           "kind": "divider",
           "dividerName": "Greta Van Fleet",
-          "dividerAlignment": "center",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -3546,7 +3718,7 @@
         {
           "kind": "divider",
           "dividerName": "HAIM",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -3666,7 +3838,7 @@
         {
           "kind": "divider",
           "dividerName": "Incubus",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -3827,7 +3999,7 @@
         {
           "kind": "divider",
           "dividerName": "Iron Maiden",
-          "dividerAlignment": "center",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -3909,7 +4081,7 @@
         {
           "kind": "divider",
           "dividerName": "Jane's Addiction",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -4029,7 +4201,7 @@
         {
           "kind": "divider",
           "dividerName": "Kings of Leon",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -4073,7 +4245,130 @@
         {
           "kind": "divider",
           "dividerName": "Live",
-          "dividerAlignment": "center",
+          "dividerAlignment": "trailing",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "The Lonesome Crowded West",
+            "artistName": "Modest Mouse",
+            "year": 1997,
+            "genre": "Alternative",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1566174024",
+            "musicBrainzID": null,
+            "discogsReleaseID": 6237894,
+            "discogsMasterID": 51539,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/9G04ZNaoqjnwmhQBG-nM1Kw-KStOdah0LTdw6W7LLkc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzc4/OTQtMTQ5MjU0OTQy/MS03Mzg5LmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/kC1zyq1_RIOY2CY11llvwnKY7XuLdEdbwAA1x6uvrgI/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzc4/OTQtMTQxNDg1NDAw/NS03OTUyLmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Good News for People Who Love Bad News",
+            "artistName": "Modest Mouse",
+            "year": 2004,
+            "genre": "Indie Rock",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "201257412",
+            "musicBrainzID": null,
+            "discogsReleaseID": 30695482,
+            "discogsMasterID": 51635,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/bBfC0gapOe-hnxTtXeEkmwRGjUnxmHFoa8ISbDLK0c4/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjk1/NDgyLTE3MTY1ODg0/NzktNjA2NS5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/Ak2gvIPKDJwvBkWNJUNz96YHfkzLGOhdrf8NMuqzQu4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjk1/NDgyLTE3MTU4Nzgy/MDMtNTc2My5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "We Were Dead Before the Ship Even Sank",
+            "artistName": "Modest Mouse",
+            "year": 2007,
+            "genre": "Alternative",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "216544035",
+            "musicBrainzID": null,
+            "discogsReleaseID": 964554,
+            "discogsMasterID": 51645,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/O20XEe5lrDIJ9HR0MarCIQ7T4SE_V7XOt1FVvED5FUg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDU1/NC0xMzk1NTIwNTcx/LTEzMDcuanBlZw.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/ieNRTj3tPrGG-uQRb9vJGz4r8-d4ArxjE1wYLTd0MOI/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDU1/NC0xMzk1NTIwNTgw/LTM1MzAuanBlZw.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null,
+            "hiddenImageHashes": [
+              "R-964554-1544883578-9770.jpeg"
+            ]
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Modest Mouse",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -4200,97 +4495,7 @@
         {
           "kind": "divider",
           "dividerName": "Nine Inch Nails",
-          "dividerAlignment": "trailing",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Surfer Rosa",
-            "artistName": "Pixies",
-            "year": 1988,
-            "genre": "Alternative",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "6807969853",
-            "musicBrainzID": null,
-            "discogsReleaseID": 1939822,
-            "discogsMasterID": 16731,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/KOHKXWnmC_KsiO6SqA2L-j0cyfPpLTmprRC3E6r5jWY/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mzk4/MjItMTQ2MzQwMTE3/OC03MzczLmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/Y7Z5-dgWlrXpiKXIo9P59Spblau2-0JgBRZfY5FeUNc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mzk4/MjItMTQ2MzQwMTE3/OC01NDQ0LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": {
-              "x": 0.015,
-              "y": 0.01256281407035176,
-              "width": 0.97,
-              "height": 0.9748743718592965
-            }
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Doolittle",
-            "artistName": "Pixies",
-            "year": 1989,
-            "genre": "Alternative",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "7060469",
-            "musicBrainzID": null,
-            "discogsReleaseID": 1928081,
-            "discogsMasterID": 16764,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/mvDFoVQRV3bwpIxdvSX7OV1i9l45xr2pDLfK2bfFPTY/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjgw/ODEtMTM4NTYzOTE0/Ni03MzUzLmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/mpy2HlavXf2U-99OLBzsv0ZZVGKAFFx8KBuxySuIsrM/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjgw/ODEtMTQwMTI2ODk1/Mi02ODI3LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null,
-            "hiddenImageHashes": [
-              "R-1928081-1385639149-8206.jpeg"
-            ]
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Pixies",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -4375,7 +4580,7 @@
         {
           "kind": "divider",
           "dividerName": "Pulp",
-          "dividerAlignment": "center",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -4571,16 +4776,16 @@
         {
           "kind": "divider",
           "dividerName": "Radiohead",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
           "kind": "record",
           "album": {
-            "title": "Lonerism",
-            "artistName": "Tame Impala",
-            "year": 2012,
-            "genre": "Rock",
+            "title": "Clean",
+            "artistName": "Soccer Mommy",
+            "year": 2018,
+            "genre": "Indie Rock",
             "spineColor": [
               0.2,
               0.2,
@@ -4599,108 +4804,64 @@
               0.2,
               1.0
             ],
-            "appleMusicID": "1440825369",
+            "appleMusicID": "1324319630",
             "musicBrainzID": null,
-            "discogsReleaseID": 3937552,
-            "discogsMasterID": 477610,
+            "discogsReleaseID": 11401614,
+            "discogsMasterID": 1296728,
             "frontURL": null,
-            "backURL": "https://i.discogs.com/ou-Y-jKyGrpdN4ePTGkDQNxxDoBjYGhDwoorNHBUZyw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzc1/NTItMTQzMDYyMDY0/MS0zNzY4LmpwZWc.jpeg",
-            "discURL": "https://i.discogs.com/gqBb5qZHd7NoRWdFHL0MFxr461RVfVG-T21dZkeA4UQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzc1/NTItMTQzMDYyMDYz/OS00MjEzLmpwZWc.jpeg",
+            "backURL": "https://i.discogs.com/cZ0NZ2OvCCFZbEUpSdjI_J6JRV5Ka2_3DYqbFc6Yc4U/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDAx/NjE0LTE1NTUyNDY5/MzUtMTM1OS5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/cZ0NZ2OvCCFZbEUpSdjI_J6JRV5Ka2_3DYqbFc6Yc4U/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDAx/NjE0LTE1NTUyNDY5/MzUtMTM1OS5qcGVn.jpeg",
             "labelURL": null,
             "backCrop": null,
-            "discCrop": {
-              "x": 0.015,
-              "y": 0.015,
-              "width": 0.97,
-              "height": 0.97
-            },
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Sometimes, Forever",
+            "artistName": "Soccer Mommy",
+            "year": 2022,
+            "genre": "Alternative",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1613263151",
+            "musicBrainzID": null,
+            "discogsReleaseID": 23673041,
+            "discogsMasterID": 2683868,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/kVzkGI43HUtCu8gHUPRRy0In9WP3yOd9TgWcHSRj_QY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjcz/MDQxLTE2NTYzNjY0/MDgtOTYwOS5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/eIcDLQvlWiQHSrG3ATDpq-s6GuD7GbbyPuxY-Ymqi8A/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjcz/MDQxLTE2NTYzNjY0/MDctODM2Mi5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": null,
             "labelCrop": null,
             "hiddenImageHashes": [
-              "R-3937552-1672592098-2196.jpeg",
-              "R-3937552-1672592096-5002.jpeg"
+              "R-23673041-1656019720-5671.jpeg"
             ]
           }
         },
         {
-          "kind": "record",
-          "album": {
-            "title": "Currents B-Sides & Remixes - EP",
-            "artistName": "Tame Impala",
-            "year": 2017,
-            "genre": "Alternative",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440875696",
-            "musicBrainzID": null,
-            "discogsReleaseID": 7252111,
-            "discogsMasterID": 861083,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/sVvlIB9Ytdw2400Bt1ct-EimFAB7BxCwaOUWwmfgzvw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTIx/MTEtMTQzOTg5NDcx/Ni0yODgwLmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/qEBVtEXgYg-5w9hFXRhEJ20KvelavMfhbgVUiqAgFgc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTIx/MTEtMTQzOTg5NDcx/NS0yNzQzLmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "The Slow Rush",
-            "artistName": "Tame Impala",
-            "year": 2020,
-            "genre": "Alternative",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1497230760",
-            "musicBrainzID": null,
-            "discogsReleaseID": 14783822,
-            "discogsMasterID": 1681919,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/-U9GSEuGqw9Md9wkpBf349vp17A_KVyl662p44ewVFc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgz/ODIyLTE1ODE2MjEy/MTctNDc0OS5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/mtE7NWcWvVnI6UNhUZklVRERNzufPuZF_OgjNleMluk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgz/ODIyLTE1ODE2MjEw/MTgtODkzMy5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
           "kind": "divider",
-          "dividerName": "Tame Impala",
-          "dividerAlignment": "leading",
+          "dividerName": "Soccer Mommy",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -4744,164 +4905,6 @@
         {
           "kind": "divider",
           "dividerName": "The Goo Goo Dolls",
-          "dividerAlignment": "center",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Hot Fuss",
-            "artistName": "The Killers",
-            "year": 2004,
-            "genre": "",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1526194184",
-            "musicBrainzID": null,
-            "discogsReleaseID": 8564231,
-            "discogsMasterID": 71471,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/GMT9P2_wAVH3gveYrcosU26Msj_wmWTwCk5AMg2eOrk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjQy/MzEtMTU0NTYzODc3/OS0xMTkzLmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/6ZT93um5Flkq6fy0kpuCb8Gz7_n2UwbqoME9bkg1ZvQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjQy/MzEtMTU0NTYzODc3/Ny03NTQ2LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Sam's Town",
-            "artistName": "The Killers",
-            "year": 2006,
-            "genre": "",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440507523",
-            "musicBrainzID": null,
-            "discogsReleaseID": 849458,
-            "discogsMasterID": 71534,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/YAZ__ABeaN-Rby25VoODSq3QMTEEsznSXKq9RzsgKCQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0OTQ1/OC0xMjU0MzM0OTEw/LmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/uquiQ1ddd7lBs7LRnELdmlRjfhJZdSZ57hLxg1aDAfs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0OTQ1/OC0xMzYzNzQzODI2/LTEwMjYuanBlZw.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Day & Age",
-            "artistName": "The Killers",
-            "year": 2008,
-            "genre": "",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440863940",
-            "musicBrainzID": null,
-            "discogsReleaseID": 11276639,
-            "discogsMasterID": 65119,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/LYLEI-q3nFRo8Yg9Cpb-zoPof_i3GUY1KAsH1RDRVQ4/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjc2/NjM5LTE1NDQ4Nzky/NzUtOTM4MC5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/VtRWdYl-2eW68bhXj4U7k8ttMEQW81GSOcSL2cyFYbU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjc2/NjM5LTE1MTQ3NjA0/ODQtNTgwNy5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Battle Born",
-            "artistName": "The Killers",
-            "year": 2012,
-            "genre": "",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440808419",
-            "musicBrainzID": null,
-            "discogsReleaseID": 4001248,
-            "discogsMasterID": 470918,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/ORB1RxEs-QZfTK4gfR98OIxdcVzjpWlB9xI4vVegAz8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDEy/NDgtMTM1MTk2MDMy/OC04MzQ0LmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/jlc5Zn92dSScyH7_Hd9HN9LIiWa5YZx7e26BOP1axEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDEy/NDgtMTM1MTk2MDU4/NS0yOTY1LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "The Killers",
           "dividerAlignment": "trailing",
           "dividerCompact": false
         },
@@ -4993,6 +4996,126 @@
       "id": "hip_hop_rnb",
       "name": "Hip Hop R&B",
       "items": [
+        {
+          "kind": "record",
+          "album": {
+            "title": "I'm Still In Love with You",
+            "artistName": "Al Green",
+            "year": 1972,
+            "genre": "Soul",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1133378411",
+            "musicBrainzID": null,
+            "discogsReleaseID": 509261,
+            "discogsMasterID": 141247,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/FlvUN2TGruaop_NhpsByqu2g19hS06wVr4wOq2lWZFo/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTI2/MS0xMjg2NjIwNTcx/LmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/tJiZVctFZbW0FIq2HpiMweEmZR8QRmznBr5GV1kfgxo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTI2/MS0xMjg2NjIwNTk3/LmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Let's Stay Together",
+            "artistName": "Al Green",
+            "year": 1972,
+            "genre": "Soul",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "976362815",
+            "musicBrainzID": null,
+            "discogsReleaseID": 2798950,
+            "discogsMasterID": 141257,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/XZyRXIpaDIkPq3MGI0fBZ8ufViTZ2hH3OLk3DY8Nr-k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTg5/NTAtMTM5MTA4NDA4/Mi03OTg1LmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/rqy9L7VTFKU4ah689JRAa0Dr84Iskwl0HMzF5B-19Dg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTg5/NTAtMTQ5NzY0ODQ4/OC01NzYwLnBuZw.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Call Me",
+            "artistName": "Al Green",
+            "year": 1973,
+            "genre": "R&B/Soul",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1196508713",
+            "musicBrainzID": null,
+            "discogsReleaseID": 27243933,
+            "discogsMasterID": 141208,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/AnvavgRy1levgXGoy17_rSEDqLXG6sUpRRKYGJjtAP0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjQz/OTMzLTE2ODU2MzMy/MDEtMzk4OS5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/V19SqfnWpPnwAkx41MND3q7EQqAHacMdJYUyECWhDGQ/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MjQz/OTMzLTE2ODU2MzMy/MDEtODk1My5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Al Green",
+          "dividerAlignment": "leading",
+          "dividerCompact": false
+        },
         {
           "kind": "record",
           "album": {
@@ -5123,7 +5246,7 @@
         {
           "kind": "divider",
           "dividerName": "Beyonc\u00e9",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -5253,7 +5376,7 @@
         {
           "kind": "divider",
           "dividerName": "Common",
-          "dividerAlignment": "center",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -5338,7 +5461,7 @@
         {
           "kind": "divider",
           "dividerName": "Curtis Mayfield",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -5463,88 +5586,6 @@
         {
           "kind": "divider",
           "dividerName": "De La Soul",
-          "dividerAlignment": "leading",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Hot Pink",
-            "artistName": "Doja Cat",
-            "year": 2019,
-            "genre": "R&B/Soul",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1486465096",
-            "musicBrainzID": null,
-            "discogsReleaseID": 15532177,
-            "discogsMasterID": 1692792,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/0tscz3jpHnucHr6m_c-ZINEotForoIs6WUZAYYwLNqY/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTMy/MTc3LTE3MzM1MDg4/OTYtNzYyNi5wbmc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/WJC8VBq7c81Yw9sEdhmcGFRDHRWNB0mqHn20MnD3-5Y/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTMy/MTc3LTE3MzM1MDg3/MDktNDYzMC5wbmc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Planet Her",
-            "artistName": "Doja Cat",
-            "year": 2021,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1577636685",
-            "musicBrainzID": null,
-            "discogsReleaseID": 23362880,
-            "discogsMasterID": 2189101,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/Q7Cm50LI9Lf63ZiF1j42XSPsbSy1OHS7vyIYD_-wpeE/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzYy/ODgwLTE2ODI0NTk0/MzMtNzA1Ni5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/4XF70mMq1uSZZs2u7Rn-zwhNxwfOE__HVnqLagNKYtk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzYy/ODgwLTE2NTM2ODU3/NzItMTI4MS5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Doja Cat",
           "dividerAlignment": "center",
           "dividerCompact": false
         },
@@ -5845,131 +5886,6 @@
         {
           "kind": "record",
           "album": {
-            "title": "Daily Operation",
-            "artistName": "Gang Starr",
-            "year": 1992,
-            "genre": "Hip-Hop/Rap",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1442868254",
-            "musicBrainzID": null,
-            "discogsReleaseID": 1848995,
-            "discogsMasterID": 24270,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/bx4-yCJNsex6OIkaIGMPLAVWQB87vgadcd7fTDNZQ-s/rs:fit/g:sm/q:90/h:597/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDg5/OTUtMTI1OTYwNDA4/Ny5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/jiU_jhrRo1fnYlW0wcTPgqvxx0vjq4W0UVAtVMJiGr8/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDg5/OTUtMTQ4NzUyNDc0/MS0xMjA1LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Hard to Earn",
-            "artistName": "Gang Starr",
-            "year": 1994,
-            "genre": "Hip-Hop/Rap",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440845652",
-            "musicBrainzID": null,
-            "discogsReleaseID": 1162053,
-            "discogsMasterID": 24301,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/MSIcvLyMgUHCgb-7P3rLRGeUugIxYtTL1Hv1fCRmops/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIw/NTMtMTM0ODczNjA3/Mi0xNDAxLmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/Sp1A8Ru4uDkklgzOgUOKjB0nuE5DA2GwwnZWlkOrHsw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIw/NTMtMTM0ODczNjA4/Mi04NjY0LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Moment of Truth",
-            "artistName": "Gang Starr",
-            "year": 1998,
-            "genre": "Hip-Hop/Rap",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "723351765",
-            "musicBrainzID": null,
-            "discogsReleaseID": 7026758,
-            "discogsMasterID": 24326,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/Rh1TXRfMCC1yOo7xZc6xHCdK6lgRCj4d7dSEDDU4YAU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjY3/NTgtMTQzMzY1Njc0/MC0yMTU2LmpwZWc.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/KsBpqFFxewy_1J3NSR-4-G9pgjPslVtO6oSbDlz8xKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjY3/NTgtMTQzNzI1MjM0/Ni01MDc0LmpwZWc.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": {
-              "x": 0.015,
-              "y": 0.015,
-              "width": 0.97,
-              "height": 0.97
-            }
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Gang Starr",
-          "dividerAlignment": "trailing",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
             "title": "2014 Forest Hills Drive",
             "artistName": "J. Cole",
             "year": 2014,
@@ -6089,7 +6005,7 @@
         {
           "kind": "divider",
           "dividerName": "J. Cole",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -6133,7 +6049,7 @@
         {
           "kind": "divider",
           "dividerName": "JACKBOYS & Travis Scott",
-          "dividerAlignment": "center",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -6253,7 +6169,7 @@
         {
           "kind": "divider",
           "dividerName": "James Brown",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -6377,7 +6293,7 @@
         {
           "kind": "divider",
           "dividerName": "John Legend",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -6421,7 +6337,7 @@
         {
           "kind": "divider",
           "dividerName": "Kid Cudi",
-          "dividerAlignment": "center",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         },
         {
@@ -6541,6 +6457,88 @@
         {
           "kind": "divider",
           "dividerName": "Lil Uzi Vert",
+          "dividerAlignment": "center",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Daydream",
+            "artistName": "Mariah Carey",
+            "year": 1995,
+            "genre": "",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "169962059",
+            "musicBrainzID": null,
+            "discogsReleaseID": 1544431,
+            "discogsMasterID": 78027,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/CI1rcdfVCBI_r6jyQ1eDOoi5r2pa8Ee6koM28AEeRgY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDQ0/MzEtMTQzNTcwNTQ2/Mi00OTcwLmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/HTYn06NyfSjnyxjzh9dI7xvobWh5ZXtVfHrKxZ_MnxE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDQ0/MzEtMTQzNTcwNTky/MC0zNzg0LmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Butterfly",
+            "artistName": "Mariah Carey",
+            "year": 1997,
+            "genre": "",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "192812283",
+            "musicBrainzID": null,
+            "discogsReleaseID": 16155026,
+            "discogsMasterID": 78000,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/y-4iWDsn9Y7XhYYUj2w4sNlbo8mc3ufDuKkRnAkdxC4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTU1/MDI2LTE2MTU2NTI0/NjUtMzQ1OC5qcGVn.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/f-zzY0PNqGi6o3Qu6ru2kUcuLmx370jFRKA_JjP5iR4/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTU1/MDI2LTE2MDg2NzMz/MDUtNjA2Mi5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Mariah Carey",
           "dividerAlignment": "trailing",
           "dividerCompact": false
         },
@@ -6764,10 +6762,10 @@
         {
           "kind": "record",
           "album": {
-            "title": "Good Girl Gone Bad",
-            "artistName": "Rihanna",
-            "year": 2007,
-            "genre": "R&B/Soul",
+            "title": "Black On Both Sides",
+            "artistName": "Mos Def",
+            "year": 1999,
+            "genre": "Hip-Hop/Rap",
             "spineColor": [
               0.2,
               0.2,
@@ -6786,14 +6784,14 @@
               0.2,
               1.0
             ],
-            "appleMusicID": "1472503760",
+            "appleMusicID": "1444213589",
             "musicBrainzID": null,
-            "discogsReleaseID": 24150662,
-            "discogsMasterID": 20387,
+            "discogsReleaseID": 157592,
+            "discogsMasterID": 66510,
             "frontURL": null,
-            "backURL": "https://i.discogs.com/eiYXlYeyolA9U5IO_XbFIUzuYSxwNFwzL1bX87v2lc0/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTUw/NjYyLTE2NjAwNzIy/ODMtNzcxMi5qcGVn.jpeg",
+            "backURL": "https://i.discogs.com/g44SDGNwM97QfqiE2OFViJFrVmzpxNF3dd_DMg_xAo0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzU5/Mi0xMzQ0NzA4NDMz/LTI0NzYuanBlZw.jpeg",
             "discURL": null,
-            "labelURL": "https://i.discogs.com/QrNrmikSwjcDRzu8J9Ero1XCboCdi1ASaILDh-09AfI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTUw/NjYyLTE2NjAwNzIy/ODMtMzE3OS5qcGVn.jpeg",
+            "labelURL": "https://i.discogs.com/GaRvN9x4yqInTrz7Fk0U-VFuzFGIznl1PkLM3heh1uE/rs:fit/g:sm/q:90/h:344/w:347/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzU5/Mi0xMjU1NTM5NjYx/LmpwZWc.jpeg",
             "backCrop": null,
             "discCrop": null,
             "labelCrop": null
@@ -6802,10 +6800,10 @@
         {
           "kind": "record",
           "album": {
-            "title": "Loud",
-            "artistName": "Rihanna",
-            "year": 2010,
-            "genre": "R&B/Soul",
+            "title": "The New Danger",
+            "artistName": "Mos Def",
+            "year": 2004,
+            "genre": "Hip-Hop/Rap",
             "spineColor": [
               0.2,
               0.2,
@@ -6824,65 +6822,22 @@
               0.2,
               1.0
             ],
-            "appleMusicID": "1442286224",
+            "appleMusicID": "1444012712",
             "musicBrainzID": null,
-            "discogsReleaseID": 23924657,
-            "discogsMasterID": 288815,
+            "discogsReleaseID": 27841008,
+            "discogsMasterID": 150397,
             "frontURL": null,
-            "backURL": "https://i.discogs.com/JRwwtkdwtiCn6LPTvep7MEwrmI6Hp9ayjoGH6xHqEso/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTI0/NjU3LTE2NTgxNjM4/MDMtODc3OC5qcGVn.jpeg",
+            "backURL": "https://i.discogs.com/ACATpnSJVn2W9UEr6IAnWy0VqIhRcKf61H28r1cOFq8/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODQx/MDA4LTE2OTQyMDk4/NDQtODU1NC5qcGVn.jpeg",
             "discURL": null,
-            "labelURL": "https://i.discogs.com/2tuTELxCpw-KfqSGNA8pCd7bfbSPpq1xwnl0H8ZXNeo/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTI0/NjU3LTE2NTgxNjM4/MDMtMzUzMi5qcGVn.jpeg",
+            "labelURL": "https://i.discogs.com/2msee6FZK7o405cW21zWe-MGGlXVjsMMOIrjbbyJ_5U/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODQx/MDA4LTE2OTQyMDk4/NDQtMTc3NC5qcGVn.jpeg",
             "backCrop": null,
             "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "ANTI",
-            "artistName": "Rihanna",
-            "year": 2016,
-            "genre": "R&B/Soul",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440933547",
-            "musicBrainzID": null,
-            "discogsReleaseID": 26058199,
-            "discogsMasterID": 950545,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/L2gmmVbEDEJbRXZ3briY1L15JGlpVpvNlByug6l4NW4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU4/MTk5LTE2NzYyMTcz/NTAtODM4My5qcGVn.jpeg",
-            "discURL": "https://i.discogs.com/GIKWMRNuoj2Qkyp1Zy-3nImOrl7dSmiyuRYJj_H_4-c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU4/MTk5LTE2NzY3NTc3/MTktMTY3OS5qcGVn.jpeg",
-            "labelURL": null,
-            "backCrop": null,
-            "discCrop": {
-              "x": 0.05126132028242201,
-              "y": 0.05126132028242201,
-              "width": 0.8974773594351559,
-              "height": 0.8974773594351559
-            },
             "labelCrop": null
           }
         },
         {
           "kind": "divider",
-          "dividerName": "Rihanna",
+          "dividerName": "Mos Def",
           "dividerAlignment": "trailing",
           "dividerCompact": false
         },
@@ -7406,6 +7361,50 @@
         {
           "kind": "record",
           "album": {
+            "title": "CALL ME IF YOU GET LOST",
+            "artistName": "Tyler, The Creator",
+            "year": 2023,
+            "genre": "Hip-Hop",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1573484415",
+            "musicBrainzID": null,
+            "discogsReleaseID": 28058949,
+            "discogsMasterID": 2192617,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/lVDHV8zhVZth-5VMAE0UAEKOTUOcODVix863kUzyIYk/rs:fit/g:sm/q:90/h:600/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDU4/OTQ5LTE2OTI5OTQy/MDItMjczMS5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/57BEosszmNjrmIE03z1_haQ9A4yxXE02TRXqIbaVmSs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDU4/OTQ5LTE2OTMxNTEz/MDEtMjc3Mi5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Tyler, The Creator",
+          "dividerAlignment": "trailing",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
             "title": "My Way",
             "artistName": "Usher",
             "year": 1997,
@@ -7520,7 +7519,7 @@
         {
           "kind": "divider",
           "dividerName": "Usher",
-          "dividerAlignment": "trailing",
+          "dividerAlignment": "leading",
           "dividerCompact": false
         }
       ]
@@ -8025,88 +8024,6 @@
         {
           "kind": "record",
           "album": {
-            "title": "...Baby One More Time",
-            "artistName": "Britney Spears",
-            "year": 1999,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "268284599",
-            "musicBrainzID": null,
-            "discogsReleaseID": 12937623,
-            "discogsMasterID": 27117,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/NcMye3gxk82sbD-3Udy2US8PO8Yc_dUIOXUYByA2_IY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTM3/NjIzLTE1NDQ5MDc2/MzItNDMxNC5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/YpwdaJcrJLS_wa0zN94AZeaJJdFhRBf90CXrZBCGdHI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTM3/NjIzLTE2MzY5MDAx/ODgtMTc5MC5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Oops!... I Did It Again",
-            "artistName": "Britney Spears",
-            "year": 2000,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1813910284",
-            "musicBrainzID": null,
-            "discogsReleaseID": 13552553,
-            "discogsMasterID": 27443,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/az7wkqk9Ng71eq-D-OvLubMQ58d0FnkvxgSjXHoFvVs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTUy/NTUzLTE3NTI0MjI1/OTYtNTMxNi5qcGVn.jpeg",
-            "discURL": "https://i.discogs.com/wD4IsDlxVobxn7_Y7I43yrUz1hO4sydB6wBcOnY72l8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTUy/NTUzLTE2MjkwOTUz/OTYtNzkzOC5qcGVn.jpeg",
-            "labelURL": null,
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Britney Spears",
-          "dividerAlignment": "center",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
             "title": "Doo-Wops & Hooligans",
             "artistName": "Bruno Mars",
             "year": 2010,
@@ -8221,6 +8138,131 @@
         {
           "kind": "divider",
           "dividerName": "Bruno Mars",
+          "dividerAlignment": "center",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Christina Aguilera",
+            "artistName": "Christina Aguilera",
+            "year": 1999,
+            "genre": "Pop",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1308542675",
+            "musicBrainzID": null,
+            "discogsReleaseID": 14560253,
+            "discogsMasterID": 1401799,
+            "frontURL": null,
+            "backURL": null,
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/nMaSjCJ76WHjGXCLXaYfmtdI0PT-nPRUc20wI-mMM3g/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTYw/MjUzLTE1NzcwODI3/MjgtMzk2Mi5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": {
+              "x": 0.12978086919860427,
+              "y": 0.04596731261317877,
+              "width": 0.7089256086724537,
+              "height": 0.945234144896605
+            }
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Stripped",
+            "artistName": "Christina Aguilera",
+            "year": 2002,
+            "genre": "Pop",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "279647264",
+            "musicBrainzID": null,
+            "discogsReleaseID": 26409569,
+            "discogsMasterID": 101315,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/s3Tvp5znOFgsY88owu-lCOxwHLID2LVge3O-R3CnrBU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDA5/NTY5LTE2Nzg4Mjk1/MDItMjcxMS5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/spbk_-rxPKaDYG4p1vWOWMuWE0tlhBx6fZRwfUA3gbk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDA5/NTY5LTE2Nzg4MzAx/NjUtODA3OS5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Back to Basics",
+            "artistName": "Christina Aguilera",
+            "year": 2006,
+            "genre": "Pop",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "402298887",
+            "musicBrainzID": null,
+            "discogsReleaseID": 1037477,
+            "discogsMasterID": 1427757,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/SIu2qRV7GVTQbTjJWEKMyx9foF3OSm7UUAff3xvSVws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzc0/NzctMTUzODY4NzQ2/My00MzE2LmpwZWc.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/uXaDEiZDbJx4wpmbYgm0xD5b9usACXZp0v6OcEZpnHw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzc0/NzctMTUzODY4NzQ1/OC0xNDA0LmpwZWc.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Christina Aguilera",
           "dividerAlignment": "trailing",
           "dividerCompact": false
         },
@@ -9181,6 +9223,140 @@
         {
           "kind": "record",
           "album": {
+            "title": "Pure Heroine",
+            "artistName": "Lorde",
+            "year": 2013,
+            "genre": "Alternative",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1440818584",
+            "musicBrainzID": null,
+            "discogsReleaseID": 36076408,
+            "discogsMasterID": 602071,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/ar6HJ9YE-DRPJM28eVKADt34SvwEA7KICPgIakCuGgs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDc2/NDA4LTE3NjczMTM5/NTMtODM4Ni5qcGVn.jpeg",
+            "discURL": null,
+            "labelURL": "https://i.discogs.com/yhpog-4BGYzP-qJLLTic95Jna1IT1-VePKoGT0HI0vY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDc2/NDA4LTE3NjczMTM5/NTgtNjk3Mi5qcGVn.jpeg",
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null,
+            "hiddenImageHashes": [
+              "R-36076408-1767313962-7546.jpeg"
+            ]
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Melodrama",
+            "artistName": "Lorde",
+            "year": 2017,
+            "genre": "Alternative",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1428764777",
+            "musicBrainzID": null,
+            "discogsReleaseID": 11816030,
+            "discogsMasterID": 1196330,
+            "frontURL": "https://i.discogs.com/_8sXg5tSAnnCBnE4_B85lOiXdkfizhfM5B6r5SIatNk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODE5/NjExLTE1Mzc4MTU2/NTMtNDU1Ny5qcGVn.jpeg",
+            "backURL": "https://i.discogs.com/J_TSFDZwW4LHRuDKxIoiZuCmJHy2mJPVrP9fTGVLnr4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODE2/MDMwLTE3NjcxOTIw/MTYtMjg3Ny5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/Y5lZpPu-sVBFMNAxUynfpigdeDKwbpobcAuBQD2dz5w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODE2/MDMwLTE3MzQ2MTEz/MDctNDQ1Ny5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": null,
+            "labelCrop": null,
+            "hiddenImageHashes": [
+              "R-11816030-1734614454-2504.jpeg"
+            ]
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Solar Power",
+            "artistName": "Lorde",
+            "year": 2021,
+            "genre": "Alternative",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1572940891",
+            "musicBrainzID": null,
+            "discogsReleaseID": 19913476,
+            "discogsMasterID": 2261653,
+            "frontURL": "https://i.discogs.com/5BRRPDZHzqUb70I9zJ8fVsCedw0RZCEctSZREfayyU0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTI0/ODI1LTE2Mjk0OTI1/ODctNTY4Ny5qcGVn.jpeg",
+            "backURL": "https://i.discogs.com/87jWUk-jIG9d5zHR6hCoUTAnNw7hnWcBZK-qNV9kfy4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTEz/NDc2LTE2Mjk0OTE2/NzYtMzgzNi5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/U5JhmUkDdNJQ8OhzC62JPh32Emm2vReag6kRyKjzuug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTEz/NDc2LTE2MjkzNTQx/MTEtNDY2Ni5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": {
+              "x": 0.08460623768811681,
+              "y": 0.07201664040635042,
+              "width": 0.8181979273419999,
+              "height": 0.8181979273419999
+            },
+            "labelCrop": null,
+            "hiddenImageHashes": [
+              "R-19913476-1629544733-4349.jpeg"
+            ]
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Lorde",
+          "dividerAlignment": "leading",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
             "title": "Messy",
             "artistName": "Olivia Dean",
             "year": 2023,
@@ -9257,7 +9433,7 @@
         {
           "kind": "divider",
           "dividerName": "Olivia Dean",
-          "dividerAlignment": "leading",
+          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -9349,7 +9525,7 @@
         {
           "kind": "divider",
           "dividerName": "Robyn",
-          "dividerAlignment": "center",
+          "dividerAlignment": "trailing",
           "dividerCompact": false
         },
         {
@@ -9474,269 +9650,7 @@
         {
           "kind": "divider",
           "dividerName": "Sabrina Carpenter",
-          "dividerAlignment": "trailing",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "In the Lonely Hour",
-            "artistName": "Sam Smith",
-            "year": 2014,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1440814069",
-            "musicBrainzID": null,
-            "discogsReleaseID": 19613767,
-            "discogsMasterID": 691657,
-            "frontURL": "https://i.discogs.com/yiSkxxjD3goYuR5tR2XCxXkykAOaFIM8LwEAbJPoL-k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjEz/NzY3LTE2MjcyNDIx/MjktMzUxMS5qcGVn.jpeg",
-            "backURL": "https://i.discogs.com/CmP2x4YkPr9ZS9pVWUqwcjIwnrFB24T6OG6HrYiRCMM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjEz/NzY3LTE2MjcyNDIy/NzUtNzI5NS5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/Guf0ooRpjWUvCcYd54bz-i0NGJLw0iXMoB-OMHbudzU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjEz/NzY3LTE2MjcyNDIy/ODUtMzQ0NC5qcGVn.jpeg",
-            "backCrop": {
-              "x": 0.12605080429217164,
-              "y": 0.12605080429217164,
-              "width": 0.7478983914156567,
-              "height": 0.7478983914156567
-            },
-            "discCrop": null,
-            "labelCrop": {
-              "x": 0.0943266250035239,
-              "y": 0.22990011371548974,
-              "width": 0.7977086072487897,
-              "height": 0.5973951125396492
-            }
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "The Thrill of It All",
-            "artistName": "Sam Smith",
-            "year": 2017,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1536646939",
-            "musicBrainzID": null,
-            "discogsReleaseID": 11109603,
-            "discogsMasterID": 1261195,
-            "frontURL": "https://i.discogs.com/BzV1ESJqL6RivoTutFXKnoKG2eb0jwi25f8YeZK5Mp8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDk0/MzYyLTE2ODQxNjA0/NTQtMjExMy5qcGVn.jpeg",
-            "backURL": "https://i.discogs.com/8LpNUrUnyGNMfQHCrrRThTuxh45Nw3diPz3ulHg_36g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTA5/NjAzLTE3NDQ5MTI5/ODUtOTk4MC5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/JqwSxiwUtuFaOnpdkz_XjRyFlrqUemPh2pjEEGgpMuA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTA5/NjAzLTE3NDQ5MTI5/ODQtNjgxOS5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Gloria",
-            "artistName": "Sam Smith",
-            "year": 2023,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1680907429",
-            "musicBrainzID": null,
-            "discogsReleaseID": 25900591,
-            "discogsMasterID": 2955541,
-            "frontURL": "https://i.discogs.com/2PcokmXUAUVEJSBHQAyZzMmB1t5TFwuYacYn2byePa8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODk1/NDY3LTE3NjE0MjMz/OTMtOTQ5MS5qcGVn.jpeg",
-            "backURL": "https://i.discogs.com/yxHPHv_jpnakhfBTBvVsUfC9B6E_idpUba1MAs0sydQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTAw/NTkxLTE2NzQ4MTc0/NTktOTQ5MC5qcGVn.jpeg",
-            "discURL": null,
-            "labelURL": "https://i.discogs.com/c5e9jd04Nt1G0e0jK1CXDclkRAdQhHZK9vqOGWpnXSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTAw/NTkxLTE2NzgxMjU1/NDAtMjEwMy5qcGVn.jpeg",
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null,
-            "hiddenImageHashes": [
-              "R-25900591-1735315666-9864.jpeg",
-              "R-25900591-1735316111-7914.jpeg"
-            ]
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Sam Smith",
           "dividerAlignment": "leading",
-          "dividerCompact": false
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Laundry Service",
-            "artistName": "Shakira",
-            "year": 2001,
-            "genre": "Latin",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "188260845",
-            "musicBrainzID": null,
-            "discogsReleaseID": 21390025,
-            "discogsMasterID": 47316,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/F_AK8z-ZrfkCq3X4g7_m1O8CbVPiSzC_u868vG4kBFQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzkw/MDI1LTE2Mzk3ODA5/NzgtNjg1NS5qcGVn.jpeg",
-            "discURL": "https://i.discogs.com/Qqlekr-glCboto4vfGxLwnjlJf40oCnvIKuPJHCBzGU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzkw/MDI1LTE2Mzk3ODA4/NjgtNjEzNC5qcGVn.jpeg",
-            "labelURL": null,
-            "backCrop": null,
-            "discCrop": {
-              "x": 0.07029485074407954,
-              "y": 0.07568530120892879,
-              "width": 0.86587883906966,
-              "height": 0.86587883906966
-            },
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Oral Fixation, Vol. 2",
-            "artistName": "Shakira",
-            "year": 2005,
-            "genre": "Pop Latino",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1817217057",
-            "musicBrainzID": null,
-            "discogsReleaseID": 19295434,
-            "discogsMasterID": 47340,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/lm9oDFtcRAjb9vHDWQ3cbDKPau3n5B8HCmYpOuG8qyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjk1/NDM0LTE2MjU1MTk0/NTktOTg1Ni5qcGVn.jpeg",
-            "discURL": "https://i.discogs.com/7O6qJgg9aNg4TooNCH2NQOF-Gd-ENpj9phsNvL8CiKY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjk1/NDM0LTE2MjU1MTky/ODUtNjAwMS5qcGVn.jpeg",
-            "labelURL": null,
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null
-          }
-        },
-        {
-          "kind": "record",
-          "album": {
-            "title": "Las Mujeres Ya No Lloran",
-            "artistName": "Shakira",
-            "year": 2024,
-            "genre": "Pop",
-            "spineColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "spineAccentColor": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
-            ],
-            "coverColor": [
-              0.2,
-              0.2,
-              0.2,
-              1.0
-            ],
-            "appleMusicID": "1731059947",
-            "musicBrainzID": null,
-            "discogsReleaseID": 30180836,
-            "discogsMasterID": 3433214,
-            "frontURL": null,
-            "backURL": "https://i.discogs.com/Tg_JZ2tWfLFb7-ZaEpc4t4me58Hh7_4aOK-zrsjuWwA/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTgw/ODM2LTE3MTEyNTg3/NTYtMjIwMi5qcGVn.jpeg",
-            "discURL": "https://i.discogs.com/DkD23ulmTCCBW1i9q_-GscH6_TXdE_XiMq3D3q9BrG8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTgw/ODM2LTE3MTEyNTg3/NjUtOTkwNi5qcGVn.jpeg",
-            "labelURL": null,
-            "backCrop": null,
-            "discCrop": null,
-            "labelCrop": null,
-            "hiddenImageHashes": [
-              "R-30180836-1711258749-7344.jpeg"
-            ]
-          }
-        },
-        {
-          "kind": "divider",
-          "dividerName": "Shakira",
-          "dividerAlignment": "center",
           "dividerCompact": false
         },
         {
@@ -9953,6 +9867,98 @@
         {
           "kind": "divider",
           "dividerName": "Taylor Swift",
+          "dividerAlignment": "center",
+          "dividerCompact": false
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Blue Neighbourhood",
+            "artistName": "Troye Sivan",
+            "year": 2015,
+            "genre": "Pop",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1876132053",
+            "musicBrainzID": null,
+            "discogsReleaseID": 36431638,
+            "discogsMasterID": 923532,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/lGb34Ki0FJw1xKTtqpv9lFbItL7Tn35L6d7-_cla_Fo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDMx/NjM4LTE3NzEwMTc1/NTYtNDM1Ni5qcGVn.jpeg",
+            "discURL": "https://i.discogs.com/Ex9ClraGs9W8lOropUr0RPakhEyqhGikYjXLsMp5M4o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDMx/NjM4LTE3NzEwMTc1/NTYtOTE3MS5qcGVn.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": {
+              "x": 0.06255229733293495,
+              "y": 0.06255229733293495,
+              "width": 0.8748954053341301,
+              "height": 0.8748954053341301
+            },
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "record",
+          "album": {
+            "title": "Something To Give Each Other",
+            "artistName": "Troye Sivan",
+            "year": 2023,
+            "genre": "Pop",
+            "spineColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "spineAccentColor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "coverColor": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ],
+            "appleMusicID": "1696900144",
+            "musicBrainzID": null,
+            "discogsReleaseID": 32928429,
+            "discogsMasterID": 3272203,
+            "frontURL": null,
+            "backURL": "https://i.discogs.com/8qclMy1p-uTj_a--KT6Li8vZ5a3g_jye8Vl7pqaPLWc/rs:fit/g:sm/q:90/h:600/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTI4/NDI5LTE3MzgyNDk4/MzctNDE5OS5wbmc.jpeg",
+            "discURL": "https://i.discogs.com/bH9n6_-26pwBgM3buKk3JNNd2uYrk4Jc9pucC1KVkNM/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTI4/NDI5LTE3MzgyNDk4/MzgtNjc3OS5wbmc.jpeg",
+            "labelURL": null,
+            "backCrop": null,
+            "discCrop": {
+              "x": 0.015000000000000069,
+              "y": 0.01742500000000007,
+              "width": 0.9699999999999999,
+              "height": 0.9651499999999998
+            },
+            "labelCrop": null
+          }
+        },
+        {
+          "kind": "divider",
+          "dividerName": "Troye Sivan",
           "dividerAlignment": "trailing",
           "dividerCompact": false
         },
